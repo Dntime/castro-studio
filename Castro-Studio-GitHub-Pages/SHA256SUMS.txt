@@ -1,0 +1,2 @@
+24b1b281dff24ce7ab943740facbcfd9682e0c675eeab379d3f217cd5112a775  Castro-2.0-Android.apk
+8e116cb0d9b790dba0fcf4fe5b1c740fc0362a2f880cd230898e48fa701778a6  Castro-2.0-Windows-x64.exe

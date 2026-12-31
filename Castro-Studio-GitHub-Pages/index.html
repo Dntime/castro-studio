@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Castro Studio — Roleplay fotoğraf editörü</title>
+<meta name="description" content="Rol ekran görüntülerini düzenle, sohbetleri karelere dağıt ve forum için hazırla. Castro Studio 2.0'ı Windows veya Android'e indir.">
+<meta name="theme-color" content="#0d0e10"><link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css"><script defer src="site.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+<symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 4 11 2.7v8.4H2zm10.5-1.5L22 1v10.1h-9.5zM2 12.6h9V21l-9-1.3zm10.5 0H22V23l-9.5-1.7z"/></symbol>
+<symbol id="android" viewBox="0 0 24 24"><path d="M2 17a10 10 0 0 1 20 0z" fill="currentColor" stroke="none"/><path d="m7 9-3-5m13 5 3-5"/><path d="M7 13h.1m9.8 0h.1" stroke="#161719" stroke-width="2.1"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 2v14m-6-6 6 6 6-6M3 16v5h18v-5"/></symbol>
+<symbol id="stack" viewBox="0 0 24 24"><path d="M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+<symbol id="adjust" viewBox="0 0 24 24"><path d="M4 3v18M12 3v18M20 3v18M1 9h6m2 7h6m2-9h6"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M3 4h18v13H10l-7 5zM7 9h10M7 13h6"/></symbol>
+<symbol id="cut" viewBox="0 0 24 24"><path d="M2 9V3h6m7 0h6v6m0 6v6h-6m-7 0H2v-6M6 12h12m-6-6v12"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<a href="#basla" class="brand"><img src="logo.svg" width="39" height="39" alt="">CASTRO<span>STUDIO</span></a>
+<nav id="nav"><a href="#araclar">Özellikler</a><a href="#lisans">Lisanslar</a><a href="#kurulum">Kurulum</a><a href="#sss">SSS</a></nav>
+<a class="web" target="_blank" rel="noopener" href="https://castro-a3fd47655f.castrotechnologies.workers.dev/">Web’de aç <svg><use href="#arrow"/></svg></a>
+<button id="hamb" aria-expanded="false" aria-label="Menüyü aç" aria-controls="nav">☰</button>
+</div></header>
+<main id="basla">
+<section class="wrap hero">
+<div class="intro">
+<div class="eyebrow"><i></i> ROLEPLAY FOTOĞRAF EDİTÖRÜ</div>
+<h1>Castro<br><em>Studio</em></h1>
+<p>Rol ekran görüntülerini düzenle, sohbetleri karelere yerleştir ve forum için tek seferde hazırla.</p>
+<div class="buttons">
+<a class="btn primary" href="Castro-2.0-Windows-x64.exe" download><svg><use href="#win"/></svg>Windows için indir</a>
+<a class="btn" href="Castro-2.0-Android.apk" download><svg><use href="#android"/></svg>Android için indir</a>
+</div>
+<div class="meta">v2.0.0 <i></i> Windows x64 <i></i> Android 10+</div>
+<a class="demo" href="#lisans">24 saat ücretsiz dene <span>→</span></a>
+</div>
+<div class="visual">
+<div class="editor">
+<div class="window"><span class="dot"></span> Canlı önizleme <button id="switch" aria-label="Örnek fotoğrafı değiştir">Fotoğrafı değiştir <span>⇄</span></button></div>
+<div id="stage">
+<img class="before" src="perseus.png" alt="Kulüpte DJ kabininde iki roleplay karakteri" fetchpriority="high">
+<img class="after" src="perseus.png" alt="">
+<div class="tag left">Önce</div><div class="tag right">Sonra</div>
+<div class="split"><b><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg></b></div>
+<input type="range" id="wipe" min="0" max="100" value="42" aria-label="Önce ve sonra karşılaştırma çizgisi">
+</div>
+<div class="strip" aria-label="Renk önizlemesi">
+<button aria-pressed="true" data-style="saturate(1.22) contrast(1.1) brightness(1.06)">Gece</button>
+<button aria-pressed="false" data-style="sepia(.52) saturate(1.4) contrast(1.12)">Altın</button>
+<button aria-pressed="false" data-style="grayscale(1) contrast(1.26)">Noir</button>
+<button aria-pressed="false" data-style="hue-rotate(42deg) saturate(1.65) contrast(1.08)">Neon</button>
+</div></div></div>
+</section>
+<section id="araclar" class="line"><div class="wrap block">
+<div class="eyebrow"><i></i> ARAÇLAR</div><h2>Kareden <em>paylaşıma.</em></h2>
+<div class="features">
+<article><svg><use href="#chat"/></svg><h3>Rol SS editörü</h3><p>Kareleri sürükleyerek sırala. Sohbet satırlarını dağıt, /me ve /do yazılarını renklendir.</p></article>
+<article><svg><use href="#adjust"/></svg><h3>Bölgesel düzenleme</h3><p>Kementle alan seç, arka planı bulanıklaştır veya özel bilgileri karart. RGB eğrileriyle ışığı dengele.</p></article>
+<article><svg><use href="#stack"/></svg><h3>Katmanlar</h3><p>Logo, kavisli metin ve müzik kartı ekle. Birden çok katmanı birlikte hizala ve çoğalt.</p></article>
+<article><svg><use href="#cut"/></svg><h3>Forum çıktısı</h3><p>Tek gönderide paylaşacağın kareleri birlikte kaydet. Windows’ta tüm iletileri ZIP olarak al.</p></article>
+</div>
+<div class="planner"><div><h3>Kaç ekran görüntün var?</h3><p>Forum için otomatik bölme planını gör.</p></div>
+<div class="counter"><button id="minus" aria-label="Bir kare çıkar">−</button><output id="count">10 SS</output><button id="plus" aria-label="Bir kare ekle">+</button></div>
+<div class="result" aria-live="polite"><strong id="total"></strong><span id="plan"></span><button id="reverse" hidden>İlk iki grubun sırasını değiştir</button></div></div>
+</div></section>
+<section id="lisans" class="wrap block pricing"><div>
+<div class="eyebrow"><i></i> LİSANSLAR</div><h2>Süreni <em>seç.</em></h2>
+<p>İlk 24 saat ücretsiz. Lisans süren anahtarı ilk kez etkinleştirdiğinde başlar. Bir anahtar tek kurulumda kullanılabilir.</p>
+<p>Fiyatlar oyun içi para birimindedir. Gerçek para ödemesi alınmaz.</p>
+<div class="toggle"><button aria-pressed="true">Standart</button><button aria-pressed="false">Castro ekibi · %75 indirim</button></div>
+</div><div class="plans"><div id="plans"></div><button class="btn primary" id="request">Lisans talebi hazırla <span>→</span></button></div></section>
+<section class="line" id="kurulum"><div class="wrap block">
+<div class="eyebrow"><i></i> KURULUM</div><h2>İlk <em>giriş.</em></h2>
+<div class="platforms">
+<article><svg><use href="#win"/></svg><h3>Windows x64</h3><p>EXE dosyasını çalıştır. Microsoft Edge WebView2 Runtime gerekir. EXE dijital imza taşımıyor. Yüklemeden önce dosya kaynağını ve doğrulama değerini kontrol et.</p><a href="Castro-2.0-Windows-x64.exe" download>EXE indir · 18,5 MB <svg><use href="#download"/></svg></a></article>
+<article><svg><use href="#android"/></svg><h3>Android 10+</h3><p>APK’yı paket yükleyicisiyle aç. Güncelleme yapıyorsan mevcut uygulamayı silmeden üzerine kur. Uygulamayı kaldırmak yerel taslaklarını silebilir.</p><a href="Castro-2.0-Android.apk" download>APK indir · 7,1 MB <svg><use href="#download"/></svg></a></article>
+<article><svg><use href="#arrow"/></svg><h3>Web stüdyosu</h3><p>Tarayıcında stüdyoyu aç ve lisansını kullan. Web, Windows ve Android ayrı kurulum sayılır. Taslaklar kullandığın tarayıcı profilinde kalır.</p><a href="https://castro-a3fd47655f.castrotechnologies.workers.dev/" target="_blank" rel="noopener">Web’de aç <svg><use href="#arrow"/></svg></a></article>
+</div>
+<p>İlk açılışta internet bağlantın açıkken <b>CASTRO-</b> ile başlayan anahtarını gir ve <b>Etkinleştir</b> düğmesine bas.</p>
+<a class="hash" href="SHA256SUMS.txt" target="_blank" rel="noopener">SHA-256 doğrulama değerlerini gör ↗</a>
+</div></section>
+<section class="wrap block faq" id="sss"><div><div class="eyebrow"><i></i> DESTEK</div><h2>Sık sorulan<br><em>sorular.</em></h2></div><div>
+<details><summary>Deneme anahtarını nasıl alırım?</summary><p><a href="#lisans">Lisanslar</a> bölümünden 24 saati seç. Talep metnini kopyalayıp sana bu siteyi gönderen Castro yetkilisine ilet. Yönetici her Discord kimliği için bir deneme oluşturabilir.</p></details>
+<details><summary>Ekip indirimini nasıl kullanırım?</summary><p>Castro ekibi seçeneğini işaretle. Yetkili üyeliğini kontrol edip anahtarını oluştururken %75 indirimi uygular.</p></details>
+<details><summary>Cihazımı değiştirebilir miyim?</summary><p>Yetkiliden cihaz bağlantısını sıfırlamasını iste. Ardından aynı anahtarla yeni cihazında giriş yap. Kalan süren korunur.</p></details>
+<details><summary>İnternet olmadan çalışır mı?</summary><p>Windows ve Android uygulamaları son başarılı doğrulamadan sonra en fazla 48 saat çevrimdışı çalışabilir. Lisansın daha erken bitiyorsa o tarih geçerlidir. Web için internet gerekir.</p></details>
+<details><summary>2.0 sürümünde neler değişti?</summary><p>Lisans girişi, kalan süre göstergesi, otomatik oturum açma, bakım duyuruları ve web sürümü bildirimleri eklendi. Windows sürümü kendi penceresinde açılıyor.</p></details>
+</div></section>
+</main>
+<footer class="line"><div class="wrap bar"><a class="brand" href="#basla"><img src="logo.svg" width="33" alt="">CASTRO<span>STUDIO</span></a><small>© 2026 Castro Technologies</small><a href="#basla">Yukarı ↑</a></div></footer>
+<dialog id="form"><button id="close" aria-label="Kapat">×</button><h3>Lisans talebin</h3><p>Metni kopyala, karakter adını ve Discord ID’ni ekleyip sana bağlantıyı gönderen yetkiliye özel mesajla ilet.</p><textarea id="message" rows="6" readonly aria-label="Başvuru metni"></textarea><button class="btn primary" id="copy">Metni kopyala</button><small id="status" role="status"></small></dialog>
+</body></html>
